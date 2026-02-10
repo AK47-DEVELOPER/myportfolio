@@ -1,0 +1,26 @@
+@import "tailwindcss"; /* บรรทัดเดียวจบสำหรับ v4 */
+
+/* ตั้งค่าสีพื้นฐานและการสลับธีม */
+@theme {
+  --color-gold-500: #EAB308;
+  --color-gold-600: #CA8A04;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #111827;
+}
+
+/* บังคับใช้คลาส .dark สำหรับสลับโหมด */
+@variant dark (&:where(.dark, .dark *));
+
+.dark {
+  --background: #000000;
+  --foreground: #f9fafb;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  transition: all 0.5s ease;
+}
